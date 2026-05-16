@@ -1,0 +1,75 @@
+Archivo,PatientID,PatientName,StudyInstanceUID,StudyDescription,StudyDate,Modality,Rows,Columns,IntensidadPromedio
+archivos_dicom\693_J2KI.dcm,CQ500-CT-310,CQ500-CT-310,1.2.276.0.7230010.3.1.2.296485376.1.1521713414.1800996,,,CT,512.0,512.0,
+archivos_dicom\badVR.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,
+archivos_dicom\CT_small.dcm,1CT1,CompressedSamples^CT1,1.3.6.1.4.1.5962.1.2.1.20040119072730.12322,e+1,20040119,CT,128.0,128.0,904.93
+archivos_dicom\empty_charset_LEI.dcm,,,,,,,,,
+archivos_dicom\examples_jpeg2k.dcm,13US1,CompressedSamples^US1,1.3.6.1.4.1.5962.1.2.13.20040826185059.5457,,20040826,US,480.0,640.0,
+archivos_dicom\examples_overlay.dcm,021234567,Sssssss^Jsssss,1.2.124.113532.10.122.1.203.20051130.122937.2950157,abdomen^liver,20051130,MR,300.0,484.0,191.69
+archivos_dicom\examples_palette.dcm,11-05-25-142825,OB^^^^,1.3.46.670589.14.1000.210.4.199999.20110525182825.1.0,,20110525,US,350.0,800.0,53.66
+archivos_dicom\examples_rgb_color.dcm,13US1,CompressedSamples^US1,1.3.6.1.4.1.5962.1.2.13.20040826185059.5457,,20040826,US,240.0,320.0,34.27
+archivos_dicom\examples_ybr_color.dcm,204,PLA,1.2.840.114340.3.8251017118051.1.20160503.120850.2171,,20160503,US,240.0,320.0,
+archivos_dicom\ExplVR_BigEnd.dcm,,Anonymized,1.2.840.113619.2.21.848.246800003.0.1952805748.3,,1997.04.24,US,60.0,80.0,171.58
+archivos_dicom\GDCMJ2K_TextGBR.dcm,,,1.3.6.1.4.35045.178713654550621507378357964392981662901,,20110617,,400.0,400.0,
+archivos_dicom\image_dfl.dcm,,^^^^,1.3.6.1.4.1.5962.1.2.0.977067310.6001.0,,,OT,512.0,512.0,127.12
+archivos_dicom\J2K_pixelrep_mismatch.dcm,JXD191021006,JXD191021006,1.2.392.200036.9123.100.11.15002200303521616157144527203339851,,20191019,CT,512.0,512.0,
+archivos_dicom\JPEG-lossy.dcm,8NM1,CompressedSamples^NM1,1.3.6.1.4.1.5962.1.2.8.20040826185059.5457,Whole Body Bone,20040826,NM,1024.0,256.0,
+archivos_dicom\JPEG2000-embedded-sequence-delimiter.dcm,8NM1,CompressedSamples^NM1,1.3.6.1.4.1.5962.1.2.8.20040826185059.5457,Whole Body Bone,20040826,NM,1024.0,256.0,
+archivos_dicom\JPEG2000.dcm,8NM1,CompressedSamples^NM1,1.3.6.1.4.1.5962.1.2.8.20040826185059.5457,Whole Body Bone,20040826,NM,1024.0,256.0,
+archivos_dicom\JPEGLSNearLossless_08.dcm,,,,,,,45.0,10.0,
+archivos_dicom\JPEGLSNearLossless_16.dcm,,,,,,,50.0,10.0,
+archivos_dicom\JPGExtended.dcm,8NM1,CompressedSamples^NM1,1.3.6.1.4.1.5962.1.2.8.20040826185059.5457,Whole Body Bone,20040826,NM,1024.0,256.0,
+archivos_dicom\liver_1frame.dcm,99000,JANCT000,1.2.392.200103.20080913.113635.0.2009.6.22.21.43.10.22941.1,,20030417,SEG,512.0,512.0,0.14
+archivos_dicom\liver_expb_1frame.dcm,99000,JANCT000,1.2.392.200103.20080913.113635.0.2009.6.22.21.43.10.22941.1,,20030417,SEG,512.0,512.0,0.14
+archivos_dicom\meta_missing_tsyntax.dcm,,,,,,,,,
+archivos_dicom\MR_small.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_small_bigendian.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_small_expb.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_small_implicit.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_small_jp2klossless.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,
+archivos_dicom\MR_small_jpeg_ls_lossless.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,
+archivos_dicom\MR_small_padded.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_small_RLE.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,518.88
+archivos_dicom\MR_truncated.dcm,4MR1,CompressedSamples^MR1,1.3.6.1.4.1.5962.1.2.4.20040826185059.5457,,20040826,MR,64.0,64.0,
+archivos_dicom\nested_priv_SQ.dcm,,,,,,,,,
+archivos_dicom\no_meta_group_length.dcm,,,,,,,,,
+archivos_dicom\priv_SQ.dcm,,,,,,,,,
+archivos_dicom\reportsi.dcm,,Last Name^First Name,1.2.276.0.7230010.3.1.2.1787205428.166.1117461927.5,OFFIS Structured Reporting Templates,,SR,,,
+archivos_dicom\reportsi_with_empty_number_tags.dcm,,Last Name^First Name,1.2.276.0.7230010.3.1.2.1787205428.166.1117461927.5,OFFIS Structured Reporting Templates,,SR,,,
+archivos_dicom\rtdose.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013273.33
+archivos_dicom\rtdose_1frame.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013780.0
+archivos_dicom\rtdose_expb.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013273.33
+archivos_dicom\rtdose_expb_1frame.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013780.0
+archivos_dicom\rtdose_rle.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013273.33
+archivos_dicom\rtdose_rle_1frame.dcm,id11111,Lastname^Firstname,1.2.999.999.99.9.9999.8888,,20030805,RTDOSE,10.0,10.0,1013780.0
+archivos_dicom\rtplan.dcm,id00001,Last^First^mid^pre,1.22.333.4.555555.6.7777777777777777777777777777,,20030716,RTPLAN,,,
+archivos_dicom\rtplan_truncated.dcm,id00001,Last^First^mid^pre,1.22.333.4.555555.6.7777777777777777777777777777,,20030716,RTPLAN,,,
+archivos_dicom\SC_jpeg_no_color_transform.dcm,,,1.2.276.0.7230010.3.1.2.0.35989.1606514566.150780,,,,256.0,256.0,
+archivos_dicom\SC_jpeg_no_color_transform_2.dcm,,,1.2.826.0.1.3680043.8.498.32735210998394320925122197129876886444,,,,256.0,256.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cr.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cy+n1.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cy+n2.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cy+np.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cy+s2.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_dcmtk_+eb+cy+s4.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_gdcm_KY.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_jls_lossy_line.dcm,,,,,,,100.0,100.0,
+archivos_dicom\SC_rgb_jls_lossy_sample.dcm,,,,,,,100.0,100.0,
+archivos_dicom\SC_rgb_jpeg.dcm,,,1.2.826.0.1.3680043.8.498.13331179108403236084039838123417806584,,,OT,256.0,256.0,
+archivos_dicom\SC_rgb_jpeg_app14_dcmd.dcm,,,1.2.826.0.1.3680043.8.498.32735210998394320925122197129876886444,,,,256.0,256.0,
+archivos_dicom\SC_rgb_jpeg_dcmd.dcm,,,1.2.826.0.1.3680043.8.498.13331179108403236084039838123417806584,,,OT,256.0,256.0,243.97
+archivos_dicom\SC_rgb_jpeg_dcmtk.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_jpeg_gdcm.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_jpeg_lossy_gdcm.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,
+archivos_dicom\SC_rgb_rle.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,127.7
+archivos_dicom\SC_rgb_rle_16bit.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,32818.9
+archivos_dicom\SC_rgb_rle_16bit_2frame.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,32767.5
+archivos_dicom\SC_rgb_rle_2frame.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,127.5
+archivos_dicom\SC_rgb_rle_32bit.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,2150852249.3
+archivos_dicom\SC_rgb_rle_32bit_2frame.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,2147483647.5
+archivos_dicom\SC_rgb_small_odd.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,3.0,3.0,128.78
+archivos_dicom\SC_rgb_small_odd_big_endian.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,3.0,3.0,128.78
+archivos_dicom\SC_rgb_small_odd_jpeg.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,3.0,3.0,
+archivos_dicom\SC_ybr_full_422_uncompressed.dcm,ID1,Lestrade^G,1.2.826.0.1.3680043.8.498.12406831542731051035295345080039845114,,20170101,OT,100.0,100.0,127.73
+archivos_dicom\test-SR.dcm,,Test^S R,1.2.276.0.7230010.3.1.4.2139363186.7819.982086466.2,OFFIS Structured Reporting Test Document,,SR,,,
+archivos_dicom\UN_sequence.dcm,,,,,,,,,
+archivos_dicom\waveform_ecg.dcm,642341,Anonymous,1.3.76.13.65829.2.20130125082826.1072139.2,ECG,20130125,ECG,,,
